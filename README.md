@@ -111,6 +111,12 @@ The project uses Lakeflow Spark Declarative Pipelines (SDP) to define and execut
 - silver.py
 - gold.py
 
+### Pipeline Screenshot
+
+**Telecom Pipeline**
+
+![Telecom Pipeline](Screenshots/Telecome_Pipeline.png)
+
 ## Dashboard – Subscriber Usage and Churn Analytics
 
 An interactive Databricks AI/BI Dashboard was developed using the Gold-layer tables.
@@ -135,6 +141,8 @@ The dashboard consists of three analytical pages.
 
 **Churn Overview**
 
+![Churn Overview](Screenshots/Churn_Overview.jpg)
+
 ### Page 2: Usage and Revenue
 
 **Key Performance Indicators:**
@@ -153,6 +161,8 @@ The dashboard consists of three analytical pages.
 
 **Usage and Revenue**
 
+![Usage and Revenue](Screenshots/Usage_And_Revenue.jpg)
+
 ### Page 3: Support and Churn Drivers
 
 **Key Performance Indicators:**
@@ -170,6 +180,25 @@ The dashboard consists of three analytical pages.
 - Churn rate by network band
 
 **Support and Churn Drivers**
+
+![Support and Churn Drivers](Screenshots/Support_And_Churn_Drivers.jpg)
+
+## Data Validation and Reconciliation
+
+The Silver layer separates valid and rejected records based on defined validation rules.
+
+**Silver Layer Results:**
+
+| Dataset | Bronze Records | Valid Records | Rejected Records |
+|---|---:|---:|---:|
+| Plans | 8 | 5 | 3 |
+| Subscribers | 910 | 857 | 53 |
+| Usage | 4,787 | 4,693 | 94 |
+| Tickets | 1,293 | 1,239 | 54 |
+
+**Reconciliation Rule:**
+
+Bronze Records = Valid Records + Rejected Records
 
 ## Business Questions Addressed
 
@@ -192,27 +221,10 @@ This project helps answer important telecom business questions:
 - How many records were rejected during data validation?
 - Do Bronze, Silver, and Gold records reconcile correctly?
 
-## Data Validation and Reconciliation
-
-The Silver layer separates valid and rejected records based on defined validation rules.
-
-**Silver Layer Results:**
-
-| Dataset | Bronze Records | Valid Records | Rejected Records |
-|---|---:|---:|---:|
-| Plans | 8 | 5 | 3 |
-| Subscribers | 910 | 857 | 53 |
-| Usage | 4,787 | 4,693 | 94 |
-| Tickets | 1,293 | 1,239 | 54 |
-
-**Reconciliation Rule:**
-
-Bronze Records = Valid Records + Rejected Records
-
 ## GitHub Repository Structure
 
 ```text
-Subscriber-Usage-and-Churn-Analytics/
+Subscriber-Usage-And-Churn-Analytics/
 │
 ├── README.md
 │
@@ -226,9 +238,10 @@ Subscriber-Usage-and-Churn-Analytics/
 │   └── gold.py
 │
 └── Screenshots/
-    ├── Churn_Overview.png
-    ├── Usage_and_Revenue.png
-    └── Support_and_Churn_Drivers.png
+    ├── Churn_Overview.jpg
+    ├── Support_And_Churn_Drivers.jpg
+    ├── Telecome_Pipeline.png
+    └── Usage_And_Revenue.jpg
 ```
 
 ## Key Learnings
